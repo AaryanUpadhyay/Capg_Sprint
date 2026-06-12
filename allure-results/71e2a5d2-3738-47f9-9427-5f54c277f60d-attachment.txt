@@ -1,0 +1,15 @@
+{
+  id: 13322,
+  firstName: 'Aryan',
+  lastName: 'Upadhyay',
+  address: {
+    street: 'New Palam Vihar',
+    city: 'Gurgaon',
+    state: 'Haryana',
+    zipCode: '122017'
+  },
+  phoneNumber: '8448307099',
+  ssn: '943-421-4324'
+}
+Account 1: 15009, Balance: 15.5
+Account 2: 15120, Balance: 300

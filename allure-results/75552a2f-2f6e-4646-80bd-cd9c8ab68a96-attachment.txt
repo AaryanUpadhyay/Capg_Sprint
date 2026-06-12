@@ -1,0 +1,6 @@
+Status: 200
+Response: {"id":19116,"customerId":13322,"type":"SAVINGS","balance":0}
+Account ID 1: 15009
+Account ID 2: 15120
+Transfer Status: 200
+Transfer Response: Successfully transferred $100 from account #15009 to account #15120

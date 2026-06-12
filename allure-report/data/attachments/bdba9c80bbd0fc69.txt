@@ -1,0 +1,3 @@
+Customer not found. Creating user through UI...
+[ { id: 15009, customerId: 13322, type: 'CHECKING', balance: 515.5 } ]
+Account ID 1: 15009

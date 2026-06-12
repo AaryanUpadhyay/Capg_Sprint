@@ -1,0 +1,11 @@
+[
+  { id: 15009, customerId: 13322, type: 'CHECKING', balance: -584.5 },
+  { id: 15120, customerId: 13322, type: 'SAVINGS', balance: 500 },
+  { id: 15231, customerId: 13322, type: 'SAVINGS', balance: 100 },
+  { id: 15342, customerId: 13322, type: 'CHECKING', balance: 100 },
+  { id: 15897, customerId: 13322, type: 'CHECKING', balance: 100 },
+  { id: 16452, customerId: 13322, type: 'CHECKING', balance: 100 },
+  { id: 16674, customerId: 13322, type: 'SAVINGS', balance: 100 },
+  { id: 18117, customerId: 13322, type: 'SAVINGS', balance: 100 }
+]
+Account ID 1: 15009

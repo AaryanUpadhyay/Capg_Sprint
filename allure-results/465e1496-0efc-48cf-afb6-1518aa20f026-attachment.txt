@@ -1,0 +1,2 @@
+Status: 200
+Response: {"id":19005,"customerId":13322,"type":"SAVINGS","balance":0}
