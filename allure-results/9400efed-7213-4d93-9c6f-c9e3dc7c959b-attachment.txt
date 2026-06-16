@@ -1,0 +1,2 @@
+Retrieved Account ID: 17340
+{ id: 17340, customerId: 13877, type: 'CHECKING', balance: 515.5 }

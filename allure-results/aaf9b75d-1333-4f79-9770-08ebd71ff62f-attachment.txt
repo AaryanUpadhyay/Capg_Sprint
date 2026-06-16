@@ -1,0 +1,4 @@
+Customer not found. Creating user through UI...
+Response Time: 448 ms
+[ { id: 13677, customerId: 12656, type: 'CHECKING', balance: 515.5 } ]
+Account ID 1: 13677

@@ -14,3 +14,13 @@ test('Get Account Details from ID', async ({customerId, request}) => {
     expect(r1.status()).toBe(200);
     expect(body.customerId).toBe(customerId);
 });
+
+test('Get Account Details with random Ids', async ({customerId, request}) => {
+    let apiData = new ApiData();
+    const AccountList = await apiData.getAccountId(request, customerId)
+    const accountId = AccountList[0].id;
+    console.log('Retrieved Account ID:', accountId);
+    let r1 = await request.get(`${env.baseurl}/accounts/1000`,{ headers: { 'Content-Type': 'application/json',"Accept": "application/json" } });
+    let body = await r1.text();
+    console.log(body);
+});
